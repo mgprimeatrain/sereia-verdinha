@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guia de Cuidados Sereia Verdinha</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, warm, for customers who just got a plant
+   IDEA the plant stake / care tag that comes in the pot
+   PICTURE a leaf on an aqua field with a stake label
+   COLOUR aqua splash ground, deep leaf green ink, coral accent for pets
+   TYPE Fraunces + Nunito Sans
+   LAYOUT phone first: band, search, one column of tags; two-three columns on wider screens */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1d1a);--ink:light-dark(#0f3b33,#e6f5f2);--soft:light-dark(#4d6b65,#a9c8c2);--aqua:light-dark(#7fcdc8,#1f5c57);--aquaL:light-dark(#e3f5f3,#12302c);--leaf:light-dark(#1d6b55,#7fd6b8);--card:light-dark(#ffffff,#102925);--line:light-dark(#cfe7e3,#24433e);--warn:light-dark(#b3412e,#ff9b85);--ok:light-dark(#1d6b55,#7fd6b8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
+.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--aqua);padding-bottom:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:end}
+.brand{font-weight:800;font-size:15px;margin:0 0 14px}
+.hero h1{font-size:clamp(38px,7vw,60px)}
+.hero p{font-size:17px;max-width:30em;margin:14px 0 28px}
+.art{height:clamp(200px,30vw,300px)}
+.art svg{width:100%;height:100%;display:block}
+@media(max-width:600px){.hero .wrap{grid-template-columns:1fr;gap:0}.art{height:190px}.hero p{margin-bottom:6px}}
+</style>
+<header class="band hero">
+  <div class="wrap">
+    <div>
+      <p class="brand">Sereia Verdinha</p>
+      <h1>Guia de cuidados da sua planta</h1>
+      <p>Que bom que você está aqui! Eu sou a Renata, bióloga e dona da Sereia Verdinha. Procure abaixo o nome da sua planta e veja como cuidar dela.</p>
+    </div>
+    <div class="art" aria-hidden="true">
+      <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMax meet">
+        <defs>
+          <linearGradient id="lf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f8a6c"/><stop offset="1" stop-color="#145443"/></linearGradient>
+          <linearGradient id="pt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3efe6"/><stop offset="1" stop-color="#d9d2c3"/></linearGradient>
+        </defs>
+        <path d="M120 300 C 120 250, 150 205, 205 170" stroke="#145443" stroke-width="6" fill="none"/>
+        <path d="M205 170 C 150 120, 150 40, 230 22 C 330 0, 380 90, 330 160 C 300 200, 240 200, 205 170 Z" fill="url(#lf)"/>
+        <path d="M205 170 C 250 130, 285 80, 300 40" stroke="#7fcdc8" stroke-width="3" fill="none" opacity=".7"/>
+        <g fill="#7fcdc8">
+          <path d="M232 60 l38 -10 l-30 22z"/><path d="M226 100 l58 -14 l-50 30z"/><path d="M228 140 l66 -6 l-60 24z"/>
+          <ellipse cx="262" cy="118" rx="7" ry="11"/><ellipse cx="292" cy="96" rx="6" ry="9"/>
+        </g>
+        <path d="M60 300 C 60 240, 85 200, 120 185" stroke="#145443" stroke-width="5" fill="none"/>
+        <path d="M120 185 C 80 160, 60 110, 105 95 C 150 82, 170 140, 120 185 Z" fill="#1d6b55"/>
+        <path d="M120 185 C 115 150, 110 125, 108 100" stroke="#7fcdc8" stroke-width="2" fill="none" opacity=".6"/>
+        <rect x="292" y="196" width="10" height="104" fill="#c9bfa9"/>
+        <rect x="244" y="176" width="106" height="44" rx="6" fill="url(#pt)"/>
+        <rect x="244" y="176" width="106" height="44" rx="6" fill="none" stroke="#b8ad95"/>
+        <circle cx="262" cy="198" r="10" fill="#7fcdc8"/>
+        <path d="M282 192 h52 M282 204 h38" stroke="#0f3b33" stroke-width="4" stroke-linecap="round"/>
+        <rect x="0" y="292" width="400" height="8" fill="#145443" opacity=".25"/>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<style>
+.find{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding-block:14px}
+.find .wrap{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.find input{flex:1 1 240px;font:inherit;font-size:16px;color:var(--ink);background:var(--aquaL);border:2px solid var(--line);border-radius:12px;padding:11px 14px;min-height:46px}
+.find input:focus{outline:none;border-color:var(--leaf)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:inherit;font-size:15px;font-weight:600;color:var(--ink);background:transparent;border:2px solid var(--line);border-radius:999px;padding:8px 14px;min-height:44px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip:focus-visible,.find input:focus-visible{outline:3px solid var(--aqua);outline-offset:2px}
+</style>
+<nav class="band find" aria-label="Buscar planta">
+  <div class="wrap">
+    <label for="q" class="sr" style="position:absolute;left:-9999px">Buscar planta</label>
+    <input id="q" type="search" placeholder="Digite o nome da planta" autocomplete="off">
+    <div class="chips" id="chips">
+      <button class="chip" data-f="all" aria-pressed="true">Todas</button>
+      <button class="chip" data-f="pet" aria-pressed="false">Seguras para pets</button>
+      <button class="chip" data-f="low" aria-pressed="false">Pouca luz</button>
+      <button class="chip" data-f="sun" aria-pressed="false">Gostam de sol</button>
+    </div>
+  </div>
+</nav>
+
+<style>
+.list{padding-top:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:16px}
+.tag{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 18px 16px;display:flex;flex-direction:column;gap:10px;scroll-margin-top:110px}
+.tag:target,.tag.hl{border-color:var(--leaf);box-shadow:0 0 0 3px var(--aqua)}
+.tag h3{font-size:24px}
+.sci{font-size:14px;color:var(--soft);margin:-4px 0 0}
+.meters{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;font-weight:600}
+.m{display:flex;align-items:center;gap:6px;white-space:nowrap}
+.m svg{width:18px;height:18px;flex:none}
+.dots{display:inline-flex;gap:3px}
+.dots i{width:9px;height:9px;border-radius:50%;background:var(--line)}
+.dots i.on{background:var(--leaf)}
+.pet{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:800;align-self:flex-start;border-radius:999px;padding:4px 10px}
+.pet svg{width:16px;height:16px}
+.pet.s{color:var(--ok);background:var(--aquaL)}
+.pet.t{color:var(--warn);background:color-mix(in srgb,var(--warn) 12%,transparent)}
+.pet.a{color:#8a5a00;background:#fff1cc}
+:root[data-theme=dark] .pet.a{color:#ffd27a;background:#3a2c08}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .pet.a{color:#ffd27a;background:#3a2c08}}
+dl{margin:0;display:grid;gap:6px}
+dl div{display:grid;grid-template-columns:4.4em minmax(0,1fr);gap:8px}
+dt{font-weight:800}
+dd{margin:0}
+.empty{display:none;padding:32px 0;font-size:17px}
+.note{font-size:14px;color:var(--soft);margin:18px 0 0}
+</style>
+<main class="band list">
+  <div class="wrap">
+    <div class="grid" id="grid"></div>
+    <p class="empty" id="empty">Essa planta ainda não está no guia. Me manda uma foto que eu te explico como cuidar dela.</p>
+    <p class="note">Bolinhas de luz: 1 = aguenta pouca luz, 3 = quer sol direto. Bolinhas de água: 1 = rega pouca, 3 = solo sempre levemente úmido. No inverno, quase todas pedem menos água.</p>
+  </div>
+</main>
+
+<style>
+.rules{background:var(--aquaL)}
+.rules h2{font-size:clamp(28px,4vw,40px);margin-bottom:18px}
+.r3{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;max-width:900px}
+.r3 h3{font-size:20px;margin-bottom:6px}
+.r3 p{margin:0}
+@media(max-width:760px){.r3{grid-template-columns:1fr}}
+.foot{background:var(--ink);color:var(--bg)}
+.foot p{margin:0;max-width:40em}
+.foot strong{font-family:Fraunces,Georgia,serif;font-size:22px;display:block;margin-bottom:6px}
+</style>
+<section class="band rules">
+  <div class="wrap">
+    <h2>Duas regras que valem para quase todas</h2>
+    <div class="r3">
+      <div><h3>O teste do dedo</h3><p>Antes de regar, enfie o dedo na terra. Se os primeiros 2 cm estiverem secos, regue. Se estiverem úmidos, espere mais um pouco. Mais planta morre por excesso de água do que por falta.</p></div>
+      <div><h3>Nada de água parada</h3><p>O vaso precisa de furo embaixo, e o pratinho deve ficar sempre vazio. Água parada apodrece a raiz e atrai o mosquito da dengue.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer class="band foot">
+  <div class="wrap">
+    <p><strong>Ficou com dúvida?</strong>Planta é ser vivo e cada casa tem uma luz e uma rotina diferentes. Se algo não estiver bem, me manda uma foto que eu te ajudo.</p><p style="margin-top:14px">WhatsApp: <a href="https://wa.me/5521982372110" style="color:inherit;font-weight:800;white-space:nowrap">(21) 98237-2110</a></p><p style="margin-top:14px">Com carinho, Renata, Sereia Verdinha</p>
+  </div>
+</footer>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></g></symbol>
+  <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 2 C 8 8, 5 11.5, 5 15 a7 7 0 0 0 14 0 C 19 11.5, 16 8, 12 2Z" fill="currentColor"/></symbol>
+  <symbol id="i-paw" viewBox="0 0 24 24"><g fill="currentColor"><ellipse cx="12" cy="16" rx="5" ry="4.2"/><circle cx="5.5" cy="10" r="2.2"/><circle cx="9.5" cy="6" r="2.2"/><circle cx="14.5" cy="6" r="2.2"/><circle cx="18.5" cy="10" r="2.2"/></g></symbol>
+</svg>
+
+<script>
+{
+const P=[
+{id:"costela-de-adao",n:"Costela-de-adão",l:2,w:2,p:"t",
+ luz:"bastante claridade, mas sem sol forte batendo direto. Perto de uma janela é o ideal. Com pouca luz ela sobrevive, mas cresce devagar e as folhas novas vêm com menos recortes.",
+ agua:"quando os primeiros 2 a 3 cm da terra secarem. No verão do Rio, costuma ser 1 a 2 vezes por semana; no inverno, menos.",
+ extra:"passe um pano úmido nas folhas de vez em quando. Ela gosta de um apoio (tutor) para crescer para cima.",
+ pet:"é tóxica se for mastigada, irrita a boca de cães e gatos. Deixe fora do alcance.",
+ alerta:"folhas amareladas com terra sempre molhada indicam excesso de água. Manchas marrons e secas indicam sol direto demais."},
+{id:"filodendro",n:"Filodendro",l:2,w:2,p:"t",
+ luz:"claridade sem sol direto. Aguenta meia-sombra, mas com mais luz fica mais cheio e bonito.",
+ agua:"quando os primeiros 2 cm da terra secarem. Molhe bem e deixe escorrer pelo furo do vaso.",
+ extra:"pode podar os galhos compridos. As pontas cortadas enraízam na água e viram mudas novas.",
+ pet:"é tóxico se for mastigado. Deixe fora do alcance de cães e gatos.",
+ alerta:"galhos compridos e folhas pequenas indicam pouca luz. Folhas amarelas e moles indicam excesso de água."},
+{id:"jiboia",n:"Jiboia",l:1,w:2,p:"t",
+ luz:"claridade sem sol direto. É das mais resistentes e aguenta bem a meia-sombra. Se a sua tem folhas manchadas de branco ou amarelo, dê mais luz para as manchas não sumirem.",
+ agua:"quando a terra secar na superfície. Se as folhas murcharem, ela está com sede: regue e em poucas horas ela levanta.",
+ extra:"pode podar à vontade. Os galhos cortados enraízam fácil num copo d’água.",
+ pet:"é tóxica se for mastigada. Deixe fora do alcance de cães e gatos.",
+ alerta:"folhas amarelas indicam excesso de água. Galhos longos e pelados indicam pouca luz."},
+{id:"lirio-da-paz",n:"Lírio-da-paz",l:1,w:3,p:"t",
+ luz:"meia-sombra ou claridade sem sol direto. Para dar flores, precisa de um pouco mais de luz.",
+ agua:"gosta da terra levemente úmida, mas nunca encharcada. Ela avisa quando tem sede: as folhas caem. Regue e em poucas horas ela levanta de novo.",
+ extra:"corte as flores quando ficarem verdes ou secas, bem rente à base.",
+ pet:"é tóxico se for mastigado (apesar do nome, não é um lírio verdadeiro). Deixe fora do alcance de cães e gatos.",
+ alerta:"pontas marrons indicam ar seco ou água com muito cloro. Folhas amarelas indicam excesso de água."},
+{id:"costela-de-eva",n:"Costela-de-eva",l:3,w:2,p:"t",
+ luz:"aguenta mais sol que a costela-de-adão. Sol da manhã faz bem; evite só o sol forte da tarde.",
+ agua:"quando os primeiros 2 a 3 cm da terra secarem.",
+ extra:"ela cresce bastante e abre para os lados. Deixe espaço em volta.",
+ pet:"é tóxica se for mastigada. Deixe fora do alcance de cães e gatos.",
+ alerta:"folhas amarelas com terra sempre molhada indicam excesso de água. Folhas pálidas ou queimadas indicam sol forte demais."},
+{id:"samambaia",n:"Samambaia",l:2,w:3,p:"s",
+ luz:"claridade sem sol direto forte. Varanda coberta e clara é um ótimo lugar.",
+ agua:"a terra deve ficar sempre levemente úmida. Não deixe secar de vez, mas também não encharque. No verão, pode precisar de rega quase todo dia.",
+ extra:"ela adora umidade. Borrife água nas folhas nos dias secos e deixe longe do ar-condicionado.",
+ pet:"é segura para cães e gatos.",
+ alerta:"folhinhas secando e caindo indicam ar seco ou falta de água."},
+{id:"bromelia",n:"Bromélia",l:2,w:2,p:"s",
+ luz:"bastante claridade. Muitas aguentam o sol da manhã.",
+ agua:"regue a terra quando a superfície secar. Evite deixar água acumulada no \"copinho\" do centro da planta: no Rio, essa água parada vira criadouro do mosquito da dengue.",
+ extra:"a bromélia floresce uma vez só. Depois da flor, a planta-mãe vai enfraquecendo devagar e solta filhotes em volta. Isso é natural: os filhotes podem ser separados e plantados em outro vaso.",
+ pet:"é segura para cães e gatos.",
+ alerta:"base mole ou escura indica excesso de água."},
+{id:"orquidea",n:"Orquídea",l:2,w:1,p:"s",
+ nota:"Estes cuidados são para a orquídea mais comum em vaso, a orquídea-borboleta (Phalaenopsis).",
+ luz:"bastante claridade, sem sol direto. Uma janela com cortina fina é perfeita.",
+ agua:"em média uma vez por semana. Olhe as raízes: se estiverem prateadas, é hora de regar; se estiverem verdes, ainda têm água. Molhe bem, deixe escorrer e nunca deixe água parada no fundo do vaso.",
+ extra:"não deixe água acumulada no miolo, entre as folhas. Depois que as flores caírem, não corte a haste enquanto ela estiver verde, porque pode florir de novo. Corte só quando secar.",
+ pet:"é segura para cães e gatos.",
+ alerta:"raízes moles e escuras indicam excesso de água. Folhas murchas e enrugadas indicam falta de água."},
+{id:"aglaonema",n:"Aglaonema",l:1,w:2,p:"t",
+ luz:"as de folha verde aguentam bem a meia-sombra. As coloridas (vermelhas, rosas, brancas) precisam de mais claridade para manter a cor, mas sem sol direto.",
+ agua:"quando os primeiros 2 cm da terra secarem.",
+ extra:"não gosta de frio nem de vento do ar-condicionado batendo direto.",
+ pet:"é tóxica se for mastigada. Deixe fora do alcance de cães e gatos.",
+ alerta:"folhas amarelas e caule mole indicam excesso de água. Cores desbotando indicam pouca luz."},
+{id:"maranta",n:"Maranta",l:2,w:3,p:"s",
+ luz:"claridade sem sol direto. Sol forte desbota e queima as folhas.",
+ agua:"gosta da terra sempre levemente úmida, sem encharcar.",
+ extra:"à noite as folhas se fecham e levantam, e de manhã abrem de novo. É normal, por isso ela também é chamada de planta-que-reza. Gosta de umidade: borrife as folhas nos dias secos.",
+ pet:"é segura para cães e gatos.",
+ alerta:"pontas marrons indicam ar seco ou água com muito cloro. Folhas enroladas indicam sede."},
+{id:"peperomia",n:"Peperômia",l:2,w:1,p:"s",
+ luz:"claridade sem sol direto forte.",
+ agua:"as folhas guardam água, então ela prefere pouca rega. Regue só quando a terra estiver bem seca.",
+ extra:"é ótima para quem está começando e para quem esquece de regar.",
+ pet:"é segura para cães e gatos.",
+ alerta:"folhas moles e caindo indicam excesso de água. Folhas murchas e enrugadas indicam falta de água."},
+{id:"tostao",n:"Tostão",l:2,w:2,p:"a",
+ luz:"claridade sem sol forte. Com um pouco de sol da manhã, as folhas podem ganhar um tom arroxeado.",
+ agua:"as folhinhas guardam água. Regue quando a terra secar na superfície, sem encharcar.",
+ extra:"cresce rápido e fica linda pendente. Os galhinhos cortados enraízam fácil.",
+ pet:"pode causar irritação na pele e no estômago de cães e gatos. Deixe fora do alcance.",
+ alerta:"galhos moles e escuros indicam excesso de água. Galhos compridos e falhados indicam pouca luz."},
+{id:"barba-de-moises",n:"Barba-de-moisés",l:2,w:1,p:"s",
+ luz:"bastante claridade e lugar arejado, sem sol forte da tarde.",
+ agua:"ela vive sem terra e absorve água pelos fios. Borrife água 2 a 3 vezes por semana; no calor, pode ser mais.",
+ extra:"pendure num lugar com ventilação, para ela secar bem entre uma borrifada e outra. Embolada e sempre molhada, ela apodrece.",
+ pet:"é segura para cães e gatos.",
+ alerta:"fios escuros e com cheiro ruim indicam excesso de umidade sem ventilação. Fios quebradiços indicam falta de água."},
+{id:"brinco-de-princesa",n:"Brinco-de-princesa",l:2,w:3,p:"s",
+ luz:"gosta de clima mais ameno. No calor do Rio, prefira meia-sombra ou só o sol da manhã, longe do sol forte da tarde.",
+ agua:"terra sempre levemente úmida, sem encharcar. No verão, pode precisar de rega quase todo dia.",
+ extra:"atrai beija-flores. Tire as flores secas para estimular novas flores.",
+ pet:"é segura para cães e gatos.",
+ alerta:"flores e botões caindo indicam calor demais ou falta de água."},
+{id:"rosa-do-deserto",n:"Rosa-do-deserto",l:3,w:1,p:"t",
+ luz:"sol direto, pelo menos 4 a 6 horas por dia. É planta de sol.",
+ agua:"pouca água. Regue só quando a terra estiver completamente seca. No inverno, regue ainda menos.",
+ extra:"precisa de terra bem drenada, com areia. Perder folhas no inverno é normal. Use luvas para podar: a seiva é tóxica.",
+ pet:"é tóxica para cães, gatos e também para pessoas, se for ingerida. Deixe fora do alcance de animais e crianças.",
+ alerta:"caule (a \"batata\") mole indica excesso de água. Poucas flores indicam falta de sol."}
+];
+const PET={s:["Segura para pets","s"],t:["Tóxica para pets","t"],a:["Atenção com pets","a"]};
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const dots=n=>'<span class="dots">'+[1,2,3].map(i=>'<i class="'+(i<=n?'on':'')+'"></i>').join('')+'</span>';
+const norm=t=>t.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
+const grid=document.getElementById("grid"),q=document.getElementById("q"),empty=document.getElementById("empty");
+const cap=t=>t.charAt(0).toUpperCase()+t.slice(1);
+grid.innerHTML=P.map(x=>{const pt=PET[x.p];return '<article class="tag" id="'+x.id+'" data-k="'+esc(norm(x.n))+'" data-p="'+x.p+'" data-l="'+x.l+'">'+
+ '<h3>'+esc(x.n)+'</h3>'+(x.nota?'<p class="sci">'+esc(x.nota)+'</p>':'')+
+ '<div class="meters"><span class="m"><svg><use href="#i-sun"/></svg>Luz '+dots(x.l)+'</span><span class="m"><svg><use href="#i-drop"/></svg>Água '+dots(x.w)+'</span></div>'+
+ '<span class="pet '+pt[1]+'"><svg><use href="#i-paw"/></svg>'+pt[0]+'</span>'+
+ '<dl><div><dt>Luz</dt><dd>'+esc(cap(x.luz))+'</dd></div><div><dt>Rega</dt><dd>'+esc(cap(x.agua))+'</dd></div><div><dt>Extra</dt><dd>'+esc(cap(x.extra))+'</dd></div><div><dt>Pets</dt><dd>'+esc(cap(x.pet))+'</dd></div><div><dt>Alerta</dt><dd>'+esc(cap(x.alerta))+'</dd></div></dl></article>'}).join('');
+let f="all";
+const apply=()=>{const t=norm(q.value.trim());let n=0;
+ for(const c of grid.children){const okT=!t||c.dataset.k.includes(t);
+  const okF=f==="all"||(f==="pet"&&c.dataset.p==="s")||(f==="low"&&c.dataset.l==="1")||(f==="sun"&&c.dataset.l==="3");
+  const show=okT&&okF;c.hidden=!show;if(show)n++}
+ empty.style.display=n?"none":"block"};
+q.addEventListener("input",apply);
+document.getElementById("chips").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;f=b.dataset.f;
+ for(const c of document.querySelectorAll(".chip"))c.setAttribute("aria-pressed",c===b?"true":"false");apply()});
+const jump=()=>{const id=location.hash.slice(1);const el=id&&document.getElementById(id);
+ if(el&&el.classList.contains("tag")){for(const c of grid.children)c.classList.remove("hl");el.classList.add("hl");el.scrollIntoView({block:"start"})}};
+window.addEventListener("hashchange",jump);jump();
+}
+</script>
+</body>
+</html>
